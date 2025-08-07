@@ -163,7 +163,7 @@ def openrouter_web_search(query: str) -> str:
         return f"❌ Error with OpenRouter Web Search: {str(e)}"
 
 async def openrouter_mcp_search(query: str) -> str:
-    """Use OpenRouter with Bright Data MCP"""
+    """Use OpenRouter with Bright Data The Web MCP"""
     try:
         client = OpenRouterMCPClient(OPENROUTER_API_KEY, BRIGHT_DATA_MCP_URL)
         
